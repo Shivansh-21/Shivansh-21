@@ -1,16 +1,16 @@
 # Shivansh Gupta
 
-\<table> \<tr> \<td width="34%" valign="middle">
-
-```text
-       .--.
-      |o_o |
-      |:_/ |
-     //   \ \
-    (|     | )
-   /'\_   _/`\
-   \___)=(___/
+\<table> \<tr> \<td width="34%" valign="middle">                                                        ```text
+                                                                                                         .--.
+                                                                                                        |o_o |
+                                                                                                        |:_/ |
+                                                                                                       //   \ \
+                                                                                                      (|     | )
+                                                                                                     /'\_   _/`\
+                                                                                                     \___)=(___/
 ```
+
+
 
 **SHIVANSH.G**
 
